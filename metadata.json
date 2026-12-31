@@ -1,0 +1,6 @@
+{
+  "name": "Future Fashion Council of India (FFCI)",
+  "description": "Official editorial platform for the Future Fashion Council of India (FFCI) featuring fashion weeks, designer directory, membership applications, council initiatives, gallery, news, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
